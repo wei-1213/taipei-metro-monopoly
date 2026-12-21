@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {"id":"metro-01","category":"台北與捷運","question":"公館站的捷運站碼是什麼？","options":["G07","R10","BL12","O05"],"answer":0,"explanation":"公館站是松山新店線 G07。","source":"https://www.metro.taipei/"},
+    {"id":"metro-02","category":"台北與捷運","question":"臺北捷運文湖線在路線圖上使用哪一種顏色？","options":["棕色","紅色","綠色","藍色"],"answer":0,"explanation":"文湖線的路線識別色是棕色。","source":"https://www.metro.taipei/"},
+    {"id":"metro-03","category":"台北與捷運","question":"臺北捷運淡水信義線的代表色是什麼？","options":["紅色","橘色","黃色","綠色"],"answer":0,"explanation":"淡水信義線通常以紅色表示。","source":"https://www.metro.taipei/"},
+    {"id":"metro-04","category":"台北與捷運","question":"下列哪一站是松山新店線與中和新蘆線的轉乘站？","options":["古亭","公館","臺電大樓","景美"],"answer":0,"explanation":"古亭站可在松山新店線與中和新蘆線之間轉乘。","source":"https://www.metro.taipei/"},
+    {"id":"metro-05","category":"台北與捷運","question":"搭乘捷運時，站內的黃色警示線主要是提醒乘客什麼？","options":["不要越過月台邊緣","排隊購票","禁止拍照","出口在前方"],"answer":0,"explanation":"黃色警示線是月台安全界線，候車時應站在線後。","source":"https://www.metro.taipei/"},
+    {"id":"metro-06","category":"台北與捷運","question":"臺北捷運最適合用來查詢路線與票價的官方資訊來源是？","options":["臺北捷運官方網站","遊戲聊天群","隨機社群貼文","站外廣告傳單"],"answer":0,"explanation":"官方網站提供路網、票價與營運資訊，查詢時最可靠。","source":"https://www.metro.taipei/"},
+    {"id":"metro-07","category":"台北與捷運","question":"古亭站的站碼組合是下列哪一個？","options":["G09、O05","G07、O05","R10、BL12","BL13、R09"],"answer":0,"explanation":"古亭站是 G09 與 O05 的轉乘站。","source":"https://www.metro.taipei/"},
+    {"id":"metro-08","category":"台北與捷運","question":"從捷運站出口前往目的地時，最應優先確認哪一項？","options":["出口編號與方向","車廂顏色","列車上的廣告","月台地板圖案"],"answer":0,"explanation":"不同出口通往不同街區，先確認出口編號與方向可以少走很多路。","source":"https://www.metro.taipei/"},
+    {"id":"city-01","category":"台北生活","question":"臺北市著名的夜市之一是下列哪個？","options":["士林夜市","清境夜市","阿里山夜市","太魯閣夜市"],"answer":0,"explanation":"士林夜市是臺北知名的觀光與美食去處。","source":"https://www.travel.taipei/"},
+    {"id":"city-02","category":"台北生活","question":"臺北 101 位於臺北市哪一區？","options":["信義區","北投區","文山區","士林區"],"answer":0,"explanation":"臺北 101 位於信義計畫區的信義區。","source":"https://www.travel.taipei/"},
+    {"id":"city-03","category":"台北生活","question":"在臺北搭乘公車或捷運時，悠遊卡屬於哪一類工具？","options":["電子票證","身分證件","駕照","停車證"],"answer":0,"explanation":"悠遊卡是可用於大眾運輸與部分消費的電子票證。","source":"https://www.easycard.com.tw/"},
+    {"id":"city-04","category":"一般常識","question":"臺灣位於哪一個海域附近？","options":["西太平洋","北大西洋","地中海","南冰洋"],"answer":0,"explanation":"臺灣位於西太平洋、亞洲東側。","source":"https://www.gov.tw/"},
+    {"id":"city-05","category":"一般常識","question":"下列哪一個是臺灣常見的法定貨幣單位？","options":["新臺幣元","美元","日圓","歐元"],"answer":0,"explanation":"臺灣日常使用的貨幣是新臺幣，單位為元。","source":"https://www.cbc.gov.tw/"},
+    {"id":"campus-01","category":"大學生活","question":"大學課程中，通常用來表示一學期課程量的單位是什麼？","options":["學分","公里","公升","像素"],"answer":0,"explanation":"學分用來表示課程的學習量與修課要求。"},
+    {"id":"campus-02","category":"大學生活","question":"小組報告開始前，最適合先做哪件事？","options":["分配工作與確認期限","等最後一天再討論","只決定封面顏色","刪除所有參考資料"],"answer":0,"explanation":"先分工並確認期限，可以降低遺漏與延誤的風險。"},
+    {"id":"campus-03","category":"大學生活","question":"圖書館找書時，最常用來定位館藏的資訊是什麼？","options":["索書號","天氣預報","座號","電池容量"],"answer":0,"explanation":"索書號會指示書籍在圖書館中的分類與位置。"},
+    {"id":"campus-04","category":"大學生活","question":"下列哪一項通常是有效筆記的好方法？","options":["整理關鍵概念與自己的問題","逐字抄下所有內容","完全不寫日期","只記老師穿什麼顏色"],"answer":0,"explanation":"抓住關鍵概念並留下疑問，比逐字抄寫更方便複習。"},
+    {"id":"general-01","category":"一般常識","question":"水在一般海平面氣壓下的沸點約為幾度 Celsius？","options":["100 度","0 度","37 度","212 度"],"answer":0,"explanation":"在一般海平面氣壓下，水的沸點約為 100°C。"},
+    {"id":"general-02","category":"一般常識","question":"一天通常有幾個小時？","options":["24 小時","12 小時","48 小時","60 小時"],"answer":0,"explanation":"一天通常分為 24 小時。"},
+    {"id":"general-03","category":"一般常識","question":"下列哪一項最適合用來測量室內溫度？","options":["溫度計","指南針","碼錶","直尺"],"answer":0,"explanation":"溫度計是用來測量溫度的工具。"},
+    {"id":"general-04","category":"一般常識","question":"如果今天是星期一，兩天後是星期幾？","options":["星期三","星期二","星期四","星期日"],"answer":0,"explanation":"星期一往後一天是星期二，再一天就是星期三。"}
+  ]
+}

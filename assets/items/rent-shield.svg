@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <g stroke="#5b4038" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 盾牌 -->
+    <path d="M60 12l38 13v28c0 26-18 42-38 52-20-10-38-26-38-52V25z" fill="#9fe0cf" stroke-width="4.5"/>
+    <path d="M60 22l28 10v21c0 19-13 31-28 39z" fill="#7fd1bb" stroke="none"/>
+    <!-- 打勾 -->
+    <path d="M40 58l13 13 27-28" fill="none" stroke="#ffffff" stroke-width="10"/>
+    <path d="M40 58l13 13 27-28" fill="none" stroke="#5b4038" stroke-width="3" opacity="0"/>
+    <!-- 房子小標：免租 -->
+    <g transform="translate(78 78)">
+      <circle r="18" fill="#ffd36e" stroke-width="3.5"/>
+      <path d="M-9 1l9-8 9 8v8h-18z" fill="#ffffff" stroke-width="2.6"/>
+      <path d="M-13 -13l26 26" stroke="#e3007f" stroke-width="4"/>
+    </g>
+    <path d="M28 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ffd36e" stroke-width="2"/>
+  </g>
+</svg>

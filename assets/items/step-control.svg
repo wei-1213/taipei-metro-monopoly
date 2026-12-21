@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <g stroke="#5b4038" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 骰子 -->
+    <rect x="18" y="42" width="62" height="62" rx="16" fill="#ffffff" stroke-width="4"/>
+    <path d="M24 94q24 8 50 0" fill="none" stroke="#e5e9f2" stroke-width="5"/>
+    <circle cx="34" cy="58" r="6" fill="#f07796" stroke="none"/>
+    <circle cx="49" cy="73" r="6" fill="#f07796" stroke="none"/>
+    <circle cx="64" cy="88" r="6" fill="#f07796" stroke="none"/>
+    <!-- 天線 -->
+    <path d="M70 42V18" stroke-width="4"/>
+    <circle cx="70" cy="14" r="7" fill="#ffd36e" stroke-width="3.5"/>
+    <!-- 訊號 -->
+    <path d="M84 10q8 6 0 14M92 4q14 12 0 26" fill="none" stroke="#7fb6e8" stroke-width="4.5"/>
+    <!-- 遙控器 -->
+    <rect x="84" y="52" width="24" height="46" rx="8" fill="#7fb6e8" stroke-width="3.5"/>
+    <circle cx="96" cy="64" r="5" fill="#ff6f91" stroke-width="2.5"/>
+    <rect x="90" y="76" width="12" height="5" rx="2.5" fill="#ffffff" stroke="none"/>
+    <rect x="90" y="86" width="12" height="5" rx="2.5" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

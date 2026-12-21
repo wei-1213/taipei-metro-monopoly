@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ecff"/><stop offset="1" stop-color="#e6dcf7"/></linearGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b5fa8"/><stop offset=".55" stop-color="#d987a8"/><stop offset="1" stop-color="#ffc88f"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d2bd"/><stop offset="1" stop-color="#d9b896"/></linearGradient>
+    <clipPath id="win"><rect x="34" y="40" width="200" height="150" rx="22"/></clipPath>
+  </defs>
+  <g stroke="#5b4038" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="0" y="0" width="640" height="360" fill="url(#wall)" stroke="none"/>
+    <path d="M7 270h626v52a32 32 0 0 1-32 32H39a32 32 0 0 1-32-32z" fill="url(#floor)" stroke="none"/>
+    <path d="M7 252h626" stroke="#0070bd" stroke-width="9"/>
+    <path d="M7 270h626" stroke-width="5"/>
+
+    <!-- 窗外：黃昏到入夜，大樓燈都亮了 -->
+    <rect x="34" y="40" width="200" height="150" rx="22" fill="url(#dusk)" stroke-width="5"/>
+    <g clip-path="url(#win)" stroke-width="4">
+      <circle cx="186" cy="150" r="20" fill="#ffd27a" stroke="#f0a35e"/>
+      <path d="M176 64l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#fff6c8" stroke="none"/>
+      <circle cx="80" cy="62" r="3" fill="#fff6c8" stroke="none"/>
+      <rect x="50" y="88" width="48" height="104" rx="5" fill="#3d4378"/>
+      <rect x="108" y="66" width="56" height="126" rx="5" fill="#474e8a"/>
+      <rect x="174" y="118" width="40" height="74" rx="5" fill="#3d4378"/>
+      <g fill="#ffe08a" stroke="none">
+        <rect x="58" y="100" width="10" height="8"/><rect x="80" y="100" width="10" height="8"/><rect x="58" y="122" width="10" height="8"/><rect x="80" y="144" width="10" height="8"/>
+        <rect x="116" y="80" width="10" height="8"/><rect x="146" y="80" width="10" height="8"/><rect x="116" y="102" width="10" height="8"/><rect x="132" y="124" width="10" height="8"/><rect x="146" y="146" width="10" height="8"/>
+        <rect x="182" y="130" width="10" height="8"/><rect x="198" y="152" width="10" height="8"/>
+      </g>
+    </g>
+    <path d="M134 40v150M34 114h200" stroke-width="4" fill="none"/>
+
+    <!-- 時鐘 18:00 -->
+    <circle cx="266" cy="108" r="28" fill="#fffdf6" stroke-width="5"/>
+    <circle cx="266" cy="108" r="20" fill="none" stroke="#c7b3ea" stroke-width="3"/>
+    <path d="M266 108v-15M266 108v15" stroke-width="5"/>
+    <circle cx="266" cy="108" r="4" fill="#5b4038"/>
+
+    <!-- 桌子與大螢幕：跳出加班訊息 -->
+    <path d="M300 236h300l-10 20H310z" fill="#c98f6b" stroke-width="5"/>
+    <rect x="404" y="70" width="196" height="138" rx="14" fill="#e9eef7" stroke-width="5"/>
+    <rect x="418" y="84" width="168" height="110" rx="8" fill="#d8ecff" stroke-width="3"/>
+    <path d="M492 208h20v28h-20z" fill="#c9d1de" stroke-width="4"/>
+    <!-- 訊息視窗 -->
+    <rect x="430" y="96" width="144" height="86" rx="10" fill="#ffffff" stroke-width="4"/>
+    <rect x="430" y="96" width="144" height="22" rx="10" fill="#ff8fa8" stroke-width="4"/>
+    <circle cx="444" cy="107" r="4" fill="#fff" stroke="none"/><circle cx="456" cy="107" r="4" fill="#fff" stroke="none"/>
+    <text x="502" y="146" text-anchor="middle" font-family="'Microsoft JhengHei','Noto Sans TC',sans-serif" font-weight="900" font-size="21" fill="#e3007f" stroke="none">你要加班</text>
+    <rect x="474" y="158" width="56" height="16" rx="8" fill="#7fb6e8" stroke-width="3"/>
+    <text x="502" y="171" text-anchor="middle" font-family="'Microsoft JhengHei','Noto Sans TC',sans-serif" font-weight="800" font-size="11" fill="#fff" stroke="none">好的…</text>
+    <!-- 驚嘆號 -->
+    <path d="M604 54l-8 26" stroke="#ff6f91" stroke-width="7"/><circle cx="592" cy="94" r="4.5" fill="#ff6f91" stroke="none"/>
+
+    <!-- 角色：背包已揹好，準備下班卻被叫住 -->
+    <rect x="228" y="236" width="70" height="88" rx="16" fill="#ffb35c" stroke-width="5"/>
+    <path d="M240 258h46" stroke-width="4"/>
+    <path d="M294 336q-6-84 62-96 68 12 62 96z" fill="#7fb6e8" stroke-width="5"/>
+    <path d="M356 242l-17 28 17 16 17-16z" fill="#ffffff" stroke-width="4"/>
+    <path d="M356 270l-7 28 7 12 7-12z" fill="#ff7f9c" stroke-width="3"/>
+    <path d="M312 270q-14-24-6-46" fill="none" stroke="#ffb35c" stroke-width="10"/>
+    <!-- 頭 -->
+    <ellipse cx="356" cy="178" rx="62" ry="56" fill="#ffd9c2" stroke-width="5"/>
+    <path d="M294 182q-8-74 62-76 70 2 62 76-10-30-34-40-30 18-66 10-14 10-24 30z" fill="#5b4038" stroke-width="4"/>
+    <!-- 崩潰的表情：小黑點眼、嘴巴下垂、藍色陰影線 -->
+    <circle cx="336" cy="192" r="4.5" fill="#5b4038" stroke="none"/>
+    <circle cx="376" cy="192" r="4.5" fill="#5b4038" stroke="none"/>
+    <path d="M326 178l14 4M386 178l-14 4" stroke-width="3.5"/>
+    <path d="M346 218q10-8 20 0" fill="none" stroke-width="4"/>
+    <path d="M318 150v18M330 146v22M342 144v24" stroke="#8a9de0" stroke-width="3.5"/>
+    <path d="M426 160q8 14 0 20-8-6 0-20z" fill="#9fd8ff" stroke-width="3"/>
+
+    <!-- 標語 -->
+    <rect x="162" y="30" width="270" height="36" rx="18" fill="#fffdf6" stroke-width="4"/>
+    <text x="297" y="55" text-anchor="middle" font-family="'Microsoft JhengHei','Noto Sans TC',sans-serif" font-weight="900" font-size="19" fill="#5b4038" stroke="none">下班了？沒有，你要加班。</text>
+  </g>
+</svg>

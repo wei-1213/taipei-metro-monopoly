@@ -1,0 +1,10 @@
+{
+  "source": "使用者提供",
+  "reward": 1000,
+  "penalty": 2000,
+  "items": [
+    {"id":"jiantan-01","name":"一口煎餃","portion":"小份，6 顆","price":60,"image":"minigames/jiantan-food-price/bite-size-dumplings.png"},
+    {"id":"jiantan-02","name":"鐵板無骨雞腿排","portion":"1 支","price":100,"image":"minigames/jiantan-food-price/boneless-chicken-steak.png"},
+    {"id":"jiantan-03","name":"胡椒餅","portion":"豬肉口味，1 個","price":60,"image":"minigames/jiantan-food-price/pork-pepper-bun.png"}
+  ]
+}
